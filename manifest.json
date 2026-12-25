@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-12-25T19:41:19.145453Z",
+  "district": "allenparkschools",
+  "menu_type": "lunch",
+  "days_ahead": 28,
+  "schools": [
+    {
+      "slug": "allen-park-center-for-early-childhood-education",
+      "name": "Allen Park Center for Early Childhood Education"
+    },
+    {
+      "slug": "allen-park-high-school",
+      "name": "Allen Park High School"
+    },
+    {
+      "slug": "allen-park-middle-school",
+      "name": "Allen Park Middle School"
+    },
+    {
+      "slug": "arno-elementary",
+      "name": "Arno Elementary"
+    },
+    {
+      "slug": "bennie-elementary",
+      "name": "Bennie Elementary"
+    },
+    {
+      "slug": "lindemann-elementary",
+      "name": "Lindemann Elementary"
+    }
+  ]
+}

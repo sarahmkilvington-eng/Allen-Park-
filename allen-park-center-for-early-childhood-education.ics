@@ -1,0 +1,106 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//a2schools-cal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Allen Park Center for Early Childhood Education Lunch Menu
+X-WR-CALDESC:Lunch menus for Allen Park Center for Early Childhood Education.
+BEGIN:VEVENT
+UID:allen-park-center-for-early-childhood-education-2027-01-04@allenparkschools
+DTSTAMP:20261225T194117Z
+DTSTART;VALUE=DATE:20270104
+SUMMARY:Sammy's Cheese Pizza
+DESCRIPTION:Full menu:\nSammy's Cheese Pizza\nSalad Bar\nFresh Fruit\n1% White Milk
+END:VEVENT
+BEGIN:VEVENT
+UID:allen-park-center-for-early-childhood-education-2027-01-05@allenparkschools
+DTSTAMP:20261225T194117Z
+DTSTART;VALUE=DATE:20270105
+SUMMARY:Hamburger on WG Bun
+DESCRIPTION:Full menu:\nHamburger on WG Bun\nMixed Peppers\nFresh Fruit\n1% White Milk
+END:VEVENT
+BEGIN:VEVENT
+UID:allen-park-center-for-early-childhood-education-2027-01-06@allenparkschools
+DTSTAMP:20261225T194117Z
+DTSTART;VALUE=DATE:20270106
+SUMMARY:Lunch Menu
+DESCRIPTION:Full menu:\nBreaded Chicken Tenders\nMashed Potatoes\nWhole Grain Dinner Roll\nCucumber\nFresh Fruit\n1% White Milk
+END:VEVENT
+BEGIN:VEVENT
+UID:allen-park-center-for-early-childhood-education-2027-01-07@allenparkschools
+DTSTAMP:20261225T194117Z
+DTSTART;VALUE=DATE:20270107
+SUMMARY:Macaroni & Cheese
+DESCRIPTION:Full menu:\nMacaroni & Cheese\nCorn Bread\nCarrots\nFresh Fruit\n1% White Milk
+END:VEVENT
+BEGIN:VEVENT
+UID:allen-park-center-for-early-childhood-education-2027-01-08@allenparkschools
+DTSTAMP:20261225T194117Z
+DTSTART;VALUE=DATE:20270108
+SUMMARY:Mini Chicken Corn Dogs
+DESCRIPTION:Full menu:\nMini Chicken Corn Dogs\nSugar Snap Pea\nFresh Fruit\n1% White Milk
+END:VEVENT
+BEGIN:VEVENT
+UID:allen-park-center-for-early-childhood-education-2027-01-11@allenparkschools
+DTSTAMP:20261225T194117Z
+DTSTART;VALUE=DATE:20270111
+SUMMARY:Sammy's Cheese Pizza
+DESCRIPTION:Full menu:\nSammy's Cheese Pizza\nCucumber\nFresh Fruit\n1% White Milk
+END:VEVENT
+BEGIN:VEVENT
+UID:allen-park-center-for-early-childhood-education-2027-01-12@allenparkschools
+DTSTAMP:20261225T194117Z
+DTSTART;VALUE=DATE:20270112
+SUMMARY:Meaty Cheesy Nachos
+DESCRIPTION:Full menu:\nMeaty Cheesy Nachos\nMixed Peppers\nFresh Fruit\n1% White Milk
+END:VEVENT
+BEGIN:VEVENT
+UID:allen-park-center-for-early-childhood-education-2027-01-13@allenparkschools
+DTSTAMP:20261225T194117Z
+DTSTART;VALUE=DATE:20270113
+SUMMARY:Lunch Menu
+DESCRIPTION:Full menu:\nBreaded Chicken Tenders\nMashed Potatoes\nWhole Grain Dinner Roll\nCorn\nFresh Fruit\n1% White Milk
+END:VEVENT
+BEGIN:VEVENT
+UID:allen-park-center-for-early-childhood-education-2027-01-14@allenparkschools
+DTSTAMP:20261225T194117Z
+DTSTART;VALUE=DATE:20270114
+SUMMARY:Macaroni & Cheese
+DESCRIPTION:Full menu:\nMacaroni & Cheese\nCorn Bread\nCarrots\nFresh Fruit\n1% White Milk
+END:VEVENT
+BEGIN:VEVENT
+UID:allen-park-center-for-early-childhood-education-2027-01-15@allenparkschools
+DTSTAMP:20261225T194117Z
+DTSTART;VALUE=DATE:20270115
+SUMMARY:Italian Cheese Pull Apart Bread
+DESCRIPTION:Full menu:\nItalian Cheese Pull Apart Bread\nBroccoli\nFresh Fruit\n1% White Milk
+END:VEVENT
+BEGIN:VEVENT
+UID:allen-park-center-for-early-childhood-education-2027-01-19@allenparkschools
+DTSTAMP:20261225T194117Z
+DTSTART;VALUE=DATE:20270119
+SUMMARY:Meaty Cheesy Nachos
+DESCRIPTION:Full menu:\nMeaty Cheesy Nachos\nMixed Peppers\nFresh Fruit\n1% White Milk
+END:VEVENT
+BEGIN:VEVENT
+UID:allen-park-center-for-early-childhood-education-2027-01-20@allenparkschools
+DTSTAMP:20261225T194117Z
+DTSTART;VALUE=DATE:20270120
+SUMMARY:Lunch Menu
+DESCRIPTION:Full menu:\nBreaded Chicken Tenders\nMashed Potatoes\nWhole Grain Dinner Roll\nCarrots\nFresh Fruit\n1% White Milk
+END:VEVENT
+BEGIN:VEVENT
+UID:allen-park-center-for-early-childhood-education-2027-01-21@allenparkschools
+DTSTAMP:20261225T194117Z
+DTSTART;VALUE=DATE:20270121
+SUMMARY:Macaroni & Cheese
+DESCRIPTION:Full menu:\nMacaroni & Cheese\nCorn Bread\nSugar Snap Pea\nFresh Fruit\n1% White Milk
+END:VEVENT
+BEGIN:VEVENT
+UID:allen-park-center-for-early-childhood-education-2027-01-22@allenparkschools
+DTSTAMP:20261225T194117Z
+DTSTART;VALUE=DATE:20270122
+SUMMARY:Hamburger on WG Bun
+DESCRIPTION:Full menu:\nHamburger on WG Bun\nCucumber\nFresh Fruit\n1% White Milk
+END:VEVENT
+END:VCALENDAR
