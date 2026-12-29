@@ -7,107 +7,114 @@ X-WR-CALNAME:Allen Park High School Lunch Menu
 X-WR-CALDESC:Lunch menus for Allen Park High School.
 BEGIN:VEVENT
 UID:allen-park-high-school-2027-01-04@allenparkschools
-DTSTAMP:20261228T203732Z
+DTSTAMP:20261229T204033Z
 DTSTART;VALUE=DATE:20270104
 SUMMARY:BBQ Popcorn Chicken
 DESCRIPTION:Full menu:\nBBQ Popcorn Chicken\nBuffalo Popcorn Chicken\nChef Salad\nGreek Salad\nCaesar Salad\nTurkey Salad\nAntipasto Salad\nItalian Wrap\nPB&J Grape Uncrustable\nPB&J Strawberry Uncrustable\nHamburger on WG Bun\nCheeseburger on WG Bun\nBacon Cheeseburger on WG Bun\nFrench Fries\nKing Size Soft Pretzel\nNachos & Cheese\nPepperoni Pizza\nCheese Pizza\nBreaded Chicken Strips\nHot & Spicy Chicken Tenders\nVegetables\nFresh Fruit\n1% White Milk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-high-school-2027-01-05@allenparkschools
-DTSTAMP:20261228T203732Z
+DTSTAMP:20261229T204033Z
 DTSTART;VALUE=DATE:20270105
 SUMMARY:Walking Taco
 DESCRIPTION:Full menu:\nWalking Taco\nChef Salad\nGreek Salad\nCaesar Salad\nTurkey Salad\nAntipasto Salad\nItalian Wrap\nPB&J Grape Uncrustable\nPB&J Strawberry Uncrustable\nHamburger on WG Bun\nCheeseburger on WG Bun\nBacon Cheeseburger on WG Bun\nFrench Fries\nKing Size Soft Pretzel\nNachos & Cheese\nPizza Sticks\nBreaded Chicken Strips\nHot & Spicy Chicken Tenders\nVegetables\nFresh Fruit\n1% White Milk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-high-school-2027-01-06@allenparkschools
-DTSTAMP:20261228T203732Z
+DTSTAMP:20261229T204033Z
 DTSTART;VALUE=DATE:20270106
 SUMMARY:General Tso's Chicken
 DESCRIPTION:Full menu:\nGeneral Tso's Chicken\nAsian Ginger Chicken\nChef Salad\nGreek Salad\nCaesar Salad\nTurkey Salad\nAntipasto Salad\nItalian Wrap\nPB&J Grape Uncrustable\nPB&J Strawberry Uncrustable\nHamburger on WG Bun\nCheeseburger on WG Bun\nBacon Cheeseburger on WG Bun\nFrench Fries\nKing Size Soft Pretzel\nNachos & Cheese\nPepperoni Pizza\nCheese Pizza\nBreaded Chicken Strips\nHot & Spicy Chicken Tenders\nVegetables\nFresh Fruit\n1% White Milk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-high-school-2027-01-07@allenparkschools
-DTSTAMP:20261228T203732Z
+DTSTAMP:20261229T204033Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:Macaroni & Cheese
 DESCRIPTION:Full menu:\nMacaroni & Cheese\nBBQ Riblet Sandwich\nChef Salad\nGreek Salad\nCaesar Salad\nTurkey Salad\nAntipasto Salad\nItalian Wrap\nPB&J Grape Uncrustable\nPB&J Strawberry Uncrustable\nHamburger on WG Bun\nCheeseburger on WG Bun\nBacon Cheeseburger on WG Bun\nFrench Fries\nKing Size Soft Pretzel\nNachos & Cheese\nFrench Bread Pizza\nBreaded Chicken Strips\nHot & Spicy Chicken Tenders\nVegetables\nFresh Fruit\n1% White Milk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-high-school-2027-01-08@allenparkschools
-DTSTAMP:20261228T203732Z
+DTSTAMP:20261229T204033Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:Bosco Cheese Sticks
 DESCRIPTION:Full menu:\nBosco Cheese Sticks\nRotini Pasta w/ Meat Sauce\nChef Salad\nGreek Salad\nCaesar Salad\nTurkey Salad\nAntipasto Salad\nItalian Wrap\nPB&J Grape Uncrustable\nPB&J Strawberry Uncrustable\nHamburger on WG Bun\nCheeseburger on WG Bun\nBacon Cheeseburger on WG Bun\nFrench Fries\nKing Size Soft Pretzel\nNachos & Cheese\nPepperoni Pizza\nCheese Pizza\nBreaded Chicken Strips\nHot & Spicy Chicken Tenders\nVegetables\nFresh Fruit\n1% White Milk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-high-school-2027-01-11@allenparkschools
-DTSTAMP:20261228T203732Z
+DTSTAMP:20261229T204033Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:Chef Salad
 DESCRIPTION:Full menu:\nOrange Chicken\nKorean BBQ Chicken\nChef Salad\nGreek Salad\nCaesar Salad\nTurkey Salad\nAntipasto Salad\nItalian Wrap\nPB&J Strawberry Uncrustable\nPB&J Grape Uncrustable\nHamburger on WG Bun\nCheeseburger on WG Bun\nBacon Cheeseburger on WG Bun\nFrench Fries\nKing Size Soft Pretzel\nNachos & Cheese\nChicken Bacon Ranch Pizza\nHot & Spicy Chicken Tenders\nBreaded Chicken Strips\nVegetables\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-high-school-2027-01-12@allenparkschools
-DTSTAMP:20261228T203732Z
+DTSTAMP:20261229T204033Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:Walking Taco
 DESCRIPTION:Full menu:\nWalking Taco\nChef Salad\nGreek Salad\nCaesar Salad\nTurkey Salad\nAntipasto Salad\nItalian Wrap\nPB&J Strawberry Uncrustable\nPB&J Grape Uncrustable\nHamburger on WG Bun\nCheeseburger on WG Bun\nBacon Cheeseburger on WG Bun\nFrench Fries\nKing Size Soft Pretzel\nNachos & Cheese\nPizza Sticks\nHot & Spicy Chicken Tenders\nBreaded Chicken Strips\nVegetables\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-high-school-2027-01-13@allenparkschools
-DTSTAMP:20261228T203732Z
+DTSTAMP:20261229T204033Z
 DTSTART;VALUE=DATE:20270113
 SUMMARY:Caribbean Jerk Chicken
 DESCRIPTION:Full menu:\nCaribbean Jerk Chicken\nChicken Tikka Masala\nSticky rice\nChef Salad\nGreek Salad\nCaesar Salad\nTurkey Salad\nAntipasto Salad\nItalian Wrap\nPB&J Strawberry Uncrustable\nPB&J Grape Uncrustable\nHamburger on WG Bun\nCheeseburger on WG Bun\nBacon Cheeseburger on WG Bun\nFrench Fries\nKing Size Soft Pretzel\nNachos & Cheese\nCheese Pizza\nPepperoni Pizza\nHot & Spicy Chicken Tenders\nBreaded Chicken Strips\nVegetables\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-high-school-2027-01-14@allenparkschools
-DTSTAMP:20261228T203732Z
+DTSTAMP:20261229T204033Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Swedish Meatballs
 DESCRIPTION:Full menu:\nSwedish Meatballs\nChef Salad\nGreek Salad\nCaesar Salad\nTurkey Salad\nAntipasto Salad\nItalian Wrap\nPB&J Strawberry Uncrustable\nPB&J Grape Uncrustable\nHamburger on WG Bun\nCheeseburger on WG Bun\nBacon Cheeseburger on WG Bun\nFrench Fries\nKing Size Soft Pretzel\nNachos & Cheese\nDeep Dish Pepperoni Pizza\nHot & Spicy Chicken Tenders\nBreaded Chicken Tenders\nVegetables\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-high-school-2027-01-15@allenparkschools
-DTSTAMP:20261228T203732Z
+DTSTAMP:20261229T204033Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:Bosco Cheese Sticks
 DESCRIPTION:Full menu:\nChicken & Penne Pasta w/ Alfredo Sauce\nBosco Cheese Sticks\nChef Salad\nGreek Salad\nCaesar Salad\nTurkey Salad\nAntipasto Salad\nItalian Wrap\nPB&J Strawberry Uncrustable\nPB&J Grape Uncrustable\nHamburger on WG Bun\nCheeseburger on WG Bun\nBacon Cheeseburger on WG Bun\nFrench Fries\nKing Size Soft Pretzel\nNachos & Cheese\nHawaiian Pizza\nHot & Spicy Chicken Tenders\nBreaded Chicken Strips\nVegetables\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-high-school-2027-01-19@allenparkschools
-DTSTAMP:20261228T203732Z
+DTSTAMP:20261229T204033Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:Walking Taco
 DESCRIPTION:Full menu:\nWalking Taco\nChef Salad\nGreek Salad\nCaesar Salad\nTurkey Salad\nAntipasto Salad\nItalian Wrap\nPB&J Strawberry Uncrustable\nPB&J Grape Uncrustable\nHamburger on WG Bun\nCheeseburger on WG Bun\nBacon Cheeseburger on WG Bun\nFrench Fries\nKing Size Soft Pretzel\nNachos & Cheese\nPizza Sticks\nBreaded Chicken Strips\nHot & Spicy Chicken Tenders\nVegetables\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-high-school-2027-01-20@allenparkschools
-DTSTAMP:20261228T203732Z
+DTSTAMP:20261229T204033Z
 DTSTART;VALUE=DATE:20270120
 SUMMARY:Boneless Chicken Wings
 DESCRIPTION:Full menu:\nBoneless Chicken Wings\nChef Salad\nGreek Salad\nCaesar Salad\nTurkey Salad\nAntipasto Salad\nItalian Wrap\nPB&J Strawberry Uncrustable\nPB&J Grape Uncrustable\nHamburger on WG Bun\nCheeseburger on WG Bun\nBacon Cheeseburger on WG Bun\nFrench Fries\nKing Size Soft Pretzel\nNachos & Cheese\nPepperoni Pizza\nCheese Pizza\nHot & Spicy Chicken Tenders\nBreaded Chicken Strips\nVegetables\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-high-school-2027-01-21@allenparkschools
-DTSTAMP:20261228T203732Z
+DTSTAMP:20261229T204033Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:Macaroni & Cheese
 DESCRIPTION:Full menu:\nMacaroni & Cheese\nPulled Pork Sandwich on WG Bun\nChef Salad\nGreek Salad\nCaesar Salad\nTurkey Salad\nAntipasto Salad\nItalian Wrap\nPB&J Strawberry Uncrustable\nPB&J Grape Uncrustable\nHamburger on WG Bun\nCheeseburger on WG Bun\nBacon Cheeseburger on WG Bun\nFrench Fries\nKing Size Soft Pretzel\nNachos & Cheese\nHot & Spicy Chicken Tenders\nBreaded Chicken Strips\nVegetables\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-high-school-2027-01-22@allenparkschools
-DTSTAMP:20261228T203732Z
+DTSTAMP:20261229T204033Z
 DTSTART;VALUE=DATE:20270122
 SUMMARY:Bosco Cheese Sticks
 DESCRIPTION:Full menu:\nBosco Cheese Sticks\nBeef Ravioli\nChef Salad\nGreek Salad\nCaesar Salad\nTurkey Salad\nAntipasto Salad\nItalian Wrap\nPB&J Grape Uncrustable\nPB&J Strawberry Uncrustable\nHamburger on WG Bun\nBacon Cheeseburger on WG Bun\nFrench Fries\nKing Size Soft Pretzel\nNachos & Cheese\nPepperoni Pizza\nCheese Pizza\nHot & Spicy Chicken Tenders\nBreaded Chicken Strips\nVegetables\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-high-school-2027-01-25@allenparkschools
-DTSTAMP:20261228T203732Z
+DTSTAMP:20261229T204033Z
 DTSTART;VALUE=DATE:20270125
 SUMMARY:Boom Boom Chicken
 DESCRIPTION:Full menu:\nBoom Boom Chicken\nCherry Blossom Chicken\nChef Salad\nGreek Salad\nCaesar Salad\nTurkey Salad\nAntipasto Salad\nItalian Wrap\nPB&J Grape Uncrustable\nPB&J Strawberry Uncrustable\nCheeseburger on WG Bun\nHamburger on WG Bun\nBacon Cheeseburger on WG Bun\nFrench Fries\nKing Size Soft Pretzel\nNachos & Cheese\nPepperoni Pizza\nCheese Pizza\nHot & Spicy Chicken Tenders\nBreaded Chicken Strips\nVegetables\nFresh Fruit\nChoice of MIlk\nChoice of Juice
+END:VEVENT
+BEGIN:VEVENT
+UID:allen-park-high-school-2027-01-26@allenparkschools
+DTSTAMP:20261229T204033Z
+DTSTART;VALUE=DATE:20270126
+SUMMARY:Walking Taco
+DESCRIPTION:Full menu:\nWalking Taco\nChef Salad\nGreek Salad\nCaesar Salad\nTurkey Salad\nAntipasto Salad\nItalian Wrap\nPB&J Strawberry Uncrustable\nPB&J Grape Uncrustable\nHamburger on WG Bun\nCheeseburger on WG Bun\nBacon Cheeseburger on WG Bun\nFrench Fries\nKing Size Soft Pretzel\nNachos & Cheese\nPizza Sticks\nHot & Spicy Chicken Tenders\nBreaded Chicken Strips\nVegetables\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 END:VCALENDAR
