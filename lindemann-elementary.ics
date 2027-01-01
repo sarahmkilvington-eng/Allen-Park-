@@ -7,135 +7,142 @@ X-WR-CALNAME:Lindemann Elementary Lunch Menu
 X-WR-CALDESC:Lunch menus for Lindemann Elementary.
 BEGIN:VEVENT
 UID:lindemann-elementary-2027-01-04@allenparkschools
-DTSTAMP:20261231T203624Z
+DTSTAMP:20270101T203427Z
 DTSTART;VALUE=DATE:20270104
 SUMMARY:Sammy's Cheese Pizza
 DESCRIPTION:Full menu:\nSammy's Cheese Pizza\nPB&J Grape Uncrustable\nPB&J Strawberry Uncrustable\nSalad Bar\nCorn\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:lindemann-elementary-2027-01-05@allenparkschools
-DTSTAMP:20261231T203624Z
+DTSTAMP:20270101T203427Z
 DTSTART;VALUE=DATE:20270105
 SUMMARY:Meaty Cheesy Nachos
 DESCRIPTION:Full menu:\nMeaty Cheesy Nachos\nPB&J Grape Uncrustable\nPB&J Strawberry Uncrustable\nSalad Bar\nRefried Beans\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:lindemann-elementary-2027-01-06@allenparkschools
-DTSTAMP:20261231T203624Z
+DTSTAMP:20270101T203427Z
 DTSTART;VALUE=DATE:20270106
 SUMMARY:PB&J Grape Uncrustable
 DESCRIPTION:Full menu:\nBreaded Chicken Tenders\nWhole Grain Dinner Roll\nPB&J Grape Uncrustable\nPB&J Strawberry Uncrustable\nSalad Bar\nBroccoli\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:lindemann-elementary-2027-01-07@allenparkschools
-DTSTAMP:20261231T203624Z
+DTSTAMP:20270101T203427Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:PB&J Grape Uncrustable
 DESCRIPTION:Full menu:\nRich & Cheesy Macaroni Bites\nCorn Bread\nPB&J Grape Uncrustable\nPB&J Strawberry Uncrustable\nSalad Bar\nGreen Beans\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:lindemann-elementary-2027-01-08@allenparkschools
-DTSTAMP:20261231T203624Z
+DTSTAMP:20270101T203427Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:Mini Maple Pancakes
 DESCRIPTION:Full menu:\nMini Maple Pancakes\nTurkey Sausage Link\nPB&J Grape Uncrustable\nPB&J Strawberry Uncrustable\nSalad Bar\nCarrots\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:lindemann-elementary-2027-01-11@allenparkschools
-DTSTAMP:20261231T203624Z
+DTSTAMP:20270101T203427Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:Sammy's Pepperoni Pizza
 DESCRIPTION:Full menu:\nSammy's Pepperoni Pizza\nPB&J Grape Uncrustable\nPB&J Strawberry Uncrustable\nSalad Bar\nGreen Beans\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:lindemann-elementary-2027-01-12@allenparkschools
-DTSTAMP:20261231T203624Z
+DTSTAMP:20270101T203427Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:Soft Taco
 DESCRIPTION:Full menu:\nSoft Taco\nPB&J Grape Uncrustable\nPB&J Strawberry Uncrustable\nSalad Bar\nCilantro Rice\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:lindemann-elementary-2027-01-13@allenparkschools
-DTSTAMP:20261231T203624Z
+DTSTAMP:20270101T203427Z
 DTSTART;VALUE=DATE:20270113
 SUMMARY:PB&J Grape Uncrustable
 DESCRIPTION:Full menu:\nBreaded Chicken Nuggets\nWhole Grain Dinner Roll\nPB&J Grape Uncrustable\nPB&J Strawberry Uncrustable\nSalad Bar\nCorn\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:lindemann-elementary-2027-01-14@allenparkschools
-DTSTAMP:20261231T203624Z
+DTSTAMP:20270101T203427Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Meatloaf
 DESCRIPTION:Full menu:\nMeatloaf\nWhole Grain Dinner Roll\nPB&J Grape Uncrustable\nPB&J Strawberry Uncrustable\nSalad Bar\nMashed Potatoes\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:lindemann-elementary-2027-01-15@allenparkschools
-DTSTAMP:20261231T203624Z
+DTSTAMP:20270101T203427Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:3 Cheese Calzone
 DESCRIPTION:Full menu:\n3 Cheese Calzone\nPB&J Grape Uncrustable\nPB&J Strawberry Uncrustable\nSalad Bar\nVegetable Mix\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:lindemann-elementary-2027-01-18@allenparkschools
-DTSTAMP:20261231T203624Z
+DTSTAMP:20270101T203427Z
 DTSTART;VALUE=DATE:20270118
 SUMMARY:Sammy's Cheese Pizza
 DESCRIPTION:Full menu:\nSammy's Cheese Pizza\nPB&J Grape Uncrustable\nPB&J Strawberry Uncrustable\nSalad Bar\nCarrots\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:lindemann-elementary-2027-01-19@allenparkschools
-DTSTAMP:20261231T203624Z
+DTSTAMP:20270101T203427Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:Beef Taco Rollup
 DESCRIPTION:Full menu:\nBeef Taco Rollup\nCheddar Cheese Sauce\nPB&J Grape Uncrustable\nPB&J Strawberry Uncrustable\nSalad Bar\nTaco Fiesta Roasted Black Beans\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:lindemann-elementary-2027-01-20@allenparkschools
-DTSTAMP:20261231T203624Z
+DTSTAMP:20270101T203427Z
 DTSTART;VALUE=DATE:20270120
 SUMMARY:PB&J Grape Uncrustable
 DESCRIPTION:Full menu:\nBreaded Chicken Tenders\nWhole Grain Dinner Roll\nPB&J Grape Uncrustable\nPB&J Strawberry Uncrustable\nSalad Bar\nCorn\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:lindemann-elementary-2027-01-21@allenparkschools
-DTSTAMP:20261231T203624Z
+DTSTAMP:20270101T203427Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:Macaroni & Cheese
 DESCRIPTION:Full menu:\nMacaroni & Cheese\nWhole Grain Dinner Roll\nPB&J Grape Uncrustable\nPB&J Strawberry Uncrustable\nSalad Bar\nGreen Beans\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:lindemann-elementary-2027-01-22@allenparkschools
-DTSTAMP:20261231T203624Z
+DTSTAMP:20270101T203427Z
 DTSTART;VALUE=DATE:20270122
 SUMMARY:Bosco Cheese Sticks
 DESCRIPTION:Full menu:\nBosco Cheese Sticks\nPB&J Grape Uncrustable\nPB&J Strawberry Uncrustable\nSalad Bar\nBroccoli\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:lindemann-elementary-2027-01-25@allenparkschools
-DTSTAMP:20261231T203624Z
+DTSTAMP:20270101T203427Z
 DTSTART;VALUE=DATE:20270125
 SUMMARY:Sammy's Pepperoni Pizza
 DESCRIPTION:Full menu:\nSammy's Pepperoni Pizza\nPB&J Grape Uncrustable\nPB&J Strawberry Uncrustable\nSalad Bar\nVegetable Mix\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:lindemann-elementary-2027-01-26@allenparkschools
-DTSTAMP:20261231T203624Z
+DTSTAMP:20270101T203427Z
 DTSTART;VALUE=DATE:20270126
 SUMMARY:Soft Taco
 DESCRIPTION:Full menu:\nSoft Taco\nPB&J Grape Uncrustable\nPB&J Strawberry Uncrustable\nSalad Bar\nRefried Beans\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:lindemann-elementary-2027-01-27@allenparkschools
-DTSTAMP:20261231T203624Z
+DTSTAMP:20270101T203427Z
 DTSTART;VALUE=DATE:20270127
 SUMMARY:Chicken Sandwich on WG Bun
 DESCRIPTION:Full menu:\nChicken Sandwich on WG Bun\nPB&J Grape Uncrustable\nPB&J Strawberry Uncrustable\nSalad Bar\nGreen Beans\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:lindemann-elementary-2027-01-28@allenparkschools
-DTSTAMP:20261231T203624Z
+DTSTAMP:20270101T203427Z
 DTSTART;VALUE=DATE:20270128
 SUMMARY:PB&J Grape Uncrustable
 DESCRIPTION:Full menu:\nSloppy Joe\nBaked Lays Potato Chips\nPB&J Grape Uncrustable\nPB&J Strawberry Uncrustable\nSalad Bar\nBaby Carrots\nFresh Fruit\nChoice of MIlk\nChoice of Juice
+END:VEVENT
+BEGIN:VEVENT
+UID:lindemann-elementary-2027-01-29@allenparkschools
+DTSTAMP:20270101T203427Z
+DTSTART;VALUE=DATE:20270129
+SUMMARY:Italian Cheese Pull Apart Bread
+DESCRIPTION:Full menu:\nItalian Cheese Pull Apart Bread\nPB&J Grape Uncrustable\nPB&J Strawberry Uncrustable\nSalad Bar\nCorn\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 END:VCALENDAR

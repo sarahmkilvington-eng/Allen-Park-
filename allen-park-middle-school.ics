@@ -7,128 +7,135 @@ X-WR-CALNAME:Allen Park Middle School Lunch Menu
 X-WR-CALDESC:Lunch menus for Allen Park Middle School.
 BEGIN:VEVENT
 UID:allen-park-middle-school-2027-01-04@allenparkschools
-DTSTAMP:20261231T203623Z
+DTSTAMP:20270101T203425Z
 DTSTART;VALUE=DATE:20270104
 SUMMARY:Cherry Blossom Chicken
 DESCRIPTION:Full menu:\nCherry Blossom Chicken\nSweet Chili Chicken\nPepperoni Pizza\nCheese Pizza\nHamburger on WG Bun\nCheeseburger on WG Bun\nKing Size Soft Pretzel\nNachos & Cheese\nSalad Bar\nAsian Rice\nBroccoli\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-middle-school-2027-01-05@allenparkschools
-DTSTAMP:20261231T203623Z
+DTSTAMP:20270101T203425Z
 DTSTART;VALUE=DATE:20270105
 SUMMARY:Meaty Cheesy Nachos
 DESCRIPTION:Full menu:\nMeaty Cheesy Nachos\nCheese Enchiladas\nPepperoni Pizza\nCheese Pizza\nHamburger on WG Bun\nCheeseburger on WG Bun\nKing Size Soft Pretzel\nNachos & Cheese\nSalad Bar\nRefried Beans\nTaco Fiesta Roasted Black Beans\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-middle-school-2027-01-06@allenparkschools
-DTSTAMP:20261231T203623Z
+DTSTAMP:20270101T203425Z
 DTSTART;VALUE=DATE:20270106
 SUMMARY:Turkey & Cheese WG Sub
 DESCRIPTION:Full menu:\nTurkey & Cheese WG Sub\nSalami Sub on a WG Bun\nPasta and Bolognese Sauce\nPepperoni Pizza\nCheese Pizza\nHamburger on WG Bun\nCheeseburger on WG Bun\nKing Size Soft Pretzel\nNachos & Cheese\nSalad Bar\nTater Tots\nWhole Grain Dinner Roll\nGreen Beans\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-middle-school-2027-01-07@allenparkschools
-DTSTAMP:20261231T203623Z
+DTSTAMP:20270101T203425Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:Bosco Cheese Sticks
 DESCRIPTION:Full menu:\nBosco Cheese Sticks\nHam & Cheese Stuffer\nPepperoni Pizza\nCheese Pizza\nHamburger on WG Bun\nCheeseburger on WG Bun\nKing Size Soft Pretzel\nNachos & Cheese\nSalad Bar\nGreen Beans\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-middle-school-2027-01-08@allenparkschools
-DTSTAMP:20261231T203623Z
+DTSTAMP:20270101T203425Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:Hot & Spicy Chicken Tenders
 DESCRIPTION:Full menu:\nSeasoned Chicken Fries\nBreaded Chicken Tenders\nHot & Spicy Chicken Tenders\nPepperoni Pizza\nCheese Pizza\nHamburger on WG Bun\nCheeseburger on WG Bun\nKing Size Soft Pretzel\nNachos & Cheese\nSalad Bar\nCorn
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-middle-school-2027-01-11@allenparkschools
-DTSTAMP:20261231T203623Z
+DTSTAMP:20270101T203425Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:Boom Boom Chicken
 DESCRIPTION:Full menu:\nOrange Chicken\nBoom Boom Chicken\nPepperoni Pizza\nCheese Pizza\nHamburger on WG Bun\nCheeseburger on WG Bun\nKing Size Soft Pretzel\nNachos & Cheese\nSalad Bar\nVegetable Mix\nAsian Rice\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-middle-school-2027-01-12@allenparkschools
-DTSTAMP:20261231T203623Z
+DTSTAMP:20270101T203425Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:Meaty Cheesy Nachos
 DESCRIPTION:Full menu:\nMeaty Cheesy Nachos\nSoft Taco\nPepperoni Pizza\nCheese Pizza\nHamburger on WG Bun\nCheeseburger on WG Bun\nKing Size Soft Pretzel\nNachos & Cheese\nSalad Bar\nRefried Beans\nFlame Roasted Corn & Black Beans\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-middle-school-2027-01-13@allenparkschools
-DTSTAMP:20261231T203623Z
+DTSTAMP:20270101T203425Z
 DTSTART;VALUE=DATE:20270113
 SUMMARY:Turkey & Cheese WG Sub
 DESCRIPTION:Full menu:\nChicken & Penne Pasta w/ Alfredo Sauce\nGarlic Texas Toast\nTurkey & Cheese WG Sub\nSalami Sub on a WG Bun\nHamburger on WG Bun\nCheeseburger on WG Bun\nKing Size Soft Pretzel\nNachos & Cheese\nSalad Bar\nFrench Fries\nBroccoli\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-middle-school-2027-01-14@allenparkschools
-DTSTAMP:20261231T203623Z
+DTSTAMP:20270101T203425Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:Bosco Cheese Sticks
 DESCRIPTION:Full menu:\nBosco Cheese Sticks\nDeep Dish Pepperoni Pizza\nCheese Pizza\nHamburger on WG Bun\nCheeseburger on WG Bun\nKing Size Soft Pretzel\nNachos & Cheese\nSalad Bar\nGreen Beans\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-middle-school-2027-01-15@allenparkschools
-DTSTAMP:20261231T203623Z
+DTSTAMP:20270101T203425Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:Chicken Sandwich on WG Bun
 DESCRIPTION:Full menu:\nChicken Sandwich on WG Bun\nSpicy Chicken Sandwich on WG Bun\nPopcorn Chicken\nPepperoni Pizza\nCheese Pizza\nHamburger on WG Bun\nCheeseburger on WG Bun\nKing Size Soft Pretzel\nNachos & Cheese\nSalad Bar\nMashed Potatoes & Gravy\nCorn\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-middle-school-2027-01-19@allenparkschools
-DTSTAMP:20261231T203623Z
+DTSTAMP:20270101T203425Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:Meaty Cheesy Nachos
 DESCRIPTION:Full menu:\nMeaty Cheesy Nachos\nChili Cheese & Bean Burrito\nPepperoni Pizza\nCheese Pizza\nHamburger on WG Bun\nCheeseburger on WG Bun\nKing Size Soft Pretzel\nNachos & Cheese\nSalad Bar\nRefried Beans\nFlame Roasted Corn & Black Beans\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-middle-school-2027-01-20@allenparkschools
-DTSTAMP:20261231T203623Z
+DTSTAMP:20270101T203425Z
 DTSTART;VALUE=DATE:20270120
 SUMMARY:Turkey & Cheese WG Sub
 DESCRIPTION:Full menu:\nTurkey & Cheese WG Sub\nSalami Sub on a WG Bun\nMacaroni & Cheese\nPepperoni Pizza\nCheese Pizza\nHamburger on WG Bun\nCheeseburger on WG Bun\nKing Size Soft Pretzel\nNachos & Cheese\nSalad Bar\nCorn Bread\nCarrots\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-middle-school-2027-01-21@allenparkschools
-DTSTAMP:20261231T203623Z
+DTSTAMP:20270101T203425Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:Mini Pepperoni Calzones
 DESCRIPTION:Full menu:\nMini Pepperoni Calzones\nBosco Cheese Sticks\nPepperoni Pizza\nCheese Pizza\nHamburger on WG Bun\nCheeseburger on WG Bun\nKing Size Soft Pretzel\nNachos & Cheese\nSalad Bar\nGreen Beans\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-middle-school-2027-01-22@allenparkschools
-DTSTAMP:20261231T203623Z
+DTSTAMP:20270101T203425Z
 DTSTART;VALUE=DATE:20270122
 SUMMARY:Popcorn Chicken
 DESCRIPTION:Full menu:\nPopcorn Chicken\nBreaded Chicken Strips\nHot & Spicy Chicken Tenders\nPepperoni Pizza\nCheese Pizza\nHamburger on WG Bun\nCheeseburger on WG Bun\nKing Size Soft Pretzel\nNachos & Cheese\nSalad Bar\nMashed Potatoes & Gravy\nCorn\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-middle-school-2027-01-25@allenparkschools
-DTSTAMP:20261231T203623Z
+DTSTAMP:20270101T203425Z
 DTSTART;VALUE=DATE:20270125
 SUMMARY:Cherry Blossom Chicken
 DESCRIPTION:Full menu:\nCherry Blossom Chicken\nSweet Chili Chicken\nPepperoni Pizza\nCheese Pizza\nHamburger on WG Bun\nBacon Cheeseburger on WG Bun\nKing Size Soft Pretzel\nNachos & Cheese\nSalad Bar\nAsian Rice\nBroccoli\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-middle-school-2027-01-26@allenparkschools
-DTSTAMP:20261231T203623Z
+DTSTAMP:20270101T203425Z
 DTSTART;VALUE=DATE:20270126
 SUMMARY:Meaty Cheesy Nachos
 DESCRIPTION:Full menu:\nMeaty Cheesy Nachos\nPepperoni Pizza\nCheese Pizza\nHamburger on WG Bun\nCheeseburger on WG Bun\nKing Size Soft Pretzel\nNachos & Cheese\nSalad Bar\nRefried Beans\nFlame Roasted Corn & Black Beans\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-middle-school-2027-01-27@allenparkschools
-DTSTAMP:20261231T203623Z
+DTSTAMP:20270101T203425Z
 DTSTART;VALUE=DATE:20270127
 SUMMARY:Turkey & Cheese WG Sub
 DESCRIPTION:Full menu:\nTurkey & Cheese WG Sub\nSalami Sub on a WG Bun\nRotini Pasta w/ Meat Sauce\nWhole Grain Dinner Roll\nPepperoni Pizza\nCheese Pizza\nHamburger on WG Bun\nCheeseburger on WG Bun\nKing Size Soft Pretzel\nNachos & Cheese\nSalad Bar\nBaked Lays Potato Chips\nCarrots\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 BEGIN:VEVENT
 UID:allen-park-middle-school-2027-01-28@allenparkschools
-DTSTAMP:20261231T203623Z
+DTSTAMP:20270101T203425Z
 DTSTART;VALUE=DATE:20270128
 SUMMARY:Bosco Cheese Sticks
 DESCRIPTION:Full menu:\nBosco Cheese Sticks\nPizza Sticks\nHamburger on WG Bun\nCheeseburger on WG Bun\nKing Size Soft Pretzel\nNachos & Cheese\nSalad Bar\nGreen Beans\nFresh Fruit\nChoice of MIlk\nChoice of Juice
+END:VEVENT
+BEGIN:VEVENT
+UID:allen-park-middle-school-2027-01-29@allenparkschools
+DTSTAMP:20270101T203425Z
+DTSTART;VALUE=DATE:20270129
+SUMMARY:Chicken Sandwich on WG Bun
+DESCRIPTION:Full menu:\nSeasoned Chicken Fries\nBreaded Chicken Strips\nChicken Sandwich on WG Bun\nSpicy Chicken Sandwich on WG Bun\nPepperoni Pizza\nCheese Pizza\nHamburger on WG Bun\nCheeseburger on WG Bun\nKing Size Soft Pretzel\nNachos & Cheese\nSalad Bar\nMashed Potatoes\nCorn\nFresh Fruit\nChoice of MIlk\nChoice of Juice
 END:VEVENT
 END:VCALENDAR
